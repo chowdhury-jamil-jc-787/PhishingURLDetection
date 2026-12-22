@@ -1,0 +1,11 @@
+URL,Expected,Prediction,Correct
+https://example.com,Legitimate,Phishing,False
+https://example.org,Legitimate,Phishing,False
+https://example.net,Legitimate,Phishing,False
+https://www.google.com,Legitimate,Legitimate,True
+https://www.apple.com,Legitimate,Legitimate,True
+https://www.microsoft.com,Legitimate,Legitimate,True
+https://www.github.com,Legitimate,Legitimate,True
+https://www.wikipedia.org,Legitimate,Legitimate,True
+https://www.python.org,Legitimate,Legitimate,True
+https://www.amazon.com,Legitimate,Legitimate,True

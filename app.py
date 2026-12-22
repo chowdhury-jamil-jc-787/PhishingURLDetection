@@ -198,7 +198,7 @@ if page == "URL Detection":
         submitted = st.form_submit_button(
             "Analyze URL",
             type="primary",
-            use_container_width=True
+            width="stretch"
         )
 
     if submitted:
@@ -320,7 +320,7 @@ if page == "URL Detection":
             st.dataframe(
                 contributions.round(6),
                 hide_index=True,
-                use_container_width=True
+                width="stretch"
             )
 
             with st.expander(
@@ -403,7 +403,7 @@ elif page == "Model Performance":
     st.dataframe(
         display,
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.download_button(
@@ -479,7 +479,7 @@ elif page == "Explainable AI":
         st.dataframe(
             importance,
             hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 
     st.subheader("SHAP Beeswarm Plot")
