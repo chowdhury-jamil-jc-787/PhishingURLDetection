@@ -1,4 +1,3 @@
-
 import ipaddress
 from pathlib import Path
 from urllib.parse import urlsplit

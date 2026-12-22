@@ -1,0 +1,14 @@
+{
+    "total_records": 235370,
+    "training_records": 188296,
+    "testing_records": 47074,
+    "training_percentage": 80.0,
+    "testing_percentage": 20.0,
+    "training_legitimate": 107880,
+    "training_phishing": 80416,
+    "testing_legitimate": 26970,
+    "testing_phishing": 20104,
+    "domain_overlap": 0,
+    "random_state": 42,
+    "split_method": "StratifiedGroupKFold"
+}
